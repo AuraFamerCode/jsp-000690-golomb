@@ -1,0 +1,34 @@
+Jsp000690.h_edge_critical : ∀ (e : Jsp000690.Edge),
+  @Membership.mem.{0, 0} Jsp000690.Edge (List.{0} Jsp000690.Edge) (@List.instMembership.{0} Jsp000690.Edge) Jsp000690.H
+      e →
+    @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteEdge Jsp000690.H e)) Bool.true
+theorem Jsp000690.h_edge_critical : ∀ (e : Jsp000690.Edge),
+  @Membership.mem.{0, 0} Jsp000690.Edge (List.{0} Jsp000690.Edge) (@List.instMembership.{0} Jsp000690.Edge) Jsp000690.H
+      e →
+    @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteEdge Jsp000690.H e)) Bool.true :=
+@of_decide_eq_true
+  (∀ (e : Jsp000690.Edge),
+    @Membership.mem.{0, 0} Jsp000690.Edge (List.{0} Jsp000690.Edge) (@List.instMembership.{0} Jsp000690.Edge)
+        Jsp000690.H e →
+      @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteEdge Jsp000690.H e)) Bool.true)
+  (@List.decidableBAll.{0} Jsp000690.Edge
+    (fun (e : Jsp000690.Edge) => @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteEdge Jsp000690.H e)) Bool.true)
+    (fun (a : Jsp000690.Edge) =>
+      instDecidableEqBool (Jsp000690.twoColourable (Jsp000690.deleteEdge Jsp000690.H a)) Bool.true)
+    Jsp000690.H)
+  (@id.{0}
+    (@Eq.{1} Bool
+      (@Decidable.decide
+        (∀ (e : Jsp000690.Edge),
+          @Membership.mem.{0, 0} Jsp000690.Edge (List.{0} Jsp000690.Edge) (@List.instMembership.{0} Jsp000690.Edge)
+              Jsp000690.H e →
+            @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteEdge Jsp000690.H e)) Bool.true)
+        (@List.decidableBAll.{0} Jsp000690.Edge
+          (fun (e : Jsp000690.Edge) =>
+            @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteEdge Jsp000690.H e)) Bool.true)
+          (fun (a : Jsp000690.Edge) =>
+            instDecidableEqBool (Jsp000690.twoColourable (Jsp000690.deleteEdge Jsp000690.H a)) Bool.true)
+          Jsp000690.H))
+      Bool.true)
+    (@Eq.refl.{1} Bool Bool.true))
+'Jsp000690.h_edge_critical' does not depend on any axioms

@@ -1,0 +1,72 @@
+Jsp000690.jsp_000690 : And (@Eq.{1} Bool (Jsp000690.isUniform3 Jsp000690.H) Bool.true)
+  (And (@Eq.{1} Bool (Jsp000690.onNineVertices Jsp000690.H) Bool.true)
+    (And (@Eq.{1} Bool (Jsp000690.twoColourable Jsp000690.H) Bool.false)
+      (And
+        (@Eq.{1} Bool
+          (Jsp000690.proper3 Jsp000690.H (@OfNat.ofNat.{0} Nat (nat_lit 10458) (instOfNatNat (nat_lit 10458))))
+          Bool.true)
+        (And
+          (∀ (e : Jsp000690.Edge),
+            @Membership.mem.{0, 0} Jsp000690.Edge (List.{0} Jsp000690.Edge) (@List.instMembership.{0} Jsp000690.Edge)
+                Jsp000690.H e →
+              @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteEdge Jsp000690.H e)) Bool.true)
+          (And
+            (∀ (v : Nat),
+              @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat)
+                  (List.range (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) v →
+                @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) v →
+                  @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteVertex Jsp000690.H v)) Bool.true)
+            (∀ (v : Nat),
+              @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat)
+                  (List.range (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) v →
+                @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) v →
+                  @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 7) (instOfNatNat (nat_lit 7)))
+                    (Jsp000690.degree Jsp000690.H v)))))))
+Jsp000690.h_edge_critical : ∀ (e : Jsp000690.Edge),
+  e ∈ Jsp000690.H → Jsp000690.twoColourable (Jsp000690.deleteEdge Jsp000690.H e) = true
+Jsp000690.h_vertex_critical : ∀ (v : Nat),
+  v ∈ List.range 10 → 1 ≤ v → Jsp000690.twoColourable (Jsp000690.deleteVertex Jsp000690.H v) = true
+AuditBridge.intended : AuditBridge.IntendedStatement
+theorem Jsp000690.jsp_000690 : Jsp000690.isUniform3 Jsp000690.H = true ∧
+  Jsp000690.onNineVertices Jsp000690.H = true ∧
+    Jsp000690.twoColourable Jsp000690.H = false ∧
+      Jsp000690.proper3 Jsp000690.H 10458 = true ∧
+        (∀ (e : Jsp000690.Edge),
+            e ∈ Jsp000690.H → Jsp000690.twoColourable (Jsp000690.deleteEdge Jsp000690.H e) = true) ∧
+          (∀ (v : Nat),
+              v ∈ List.range 10 → 1 ≤ v → Jsp000690.twoColourable (Jsp000690.deleteVertex Jsp000690.H v) = true) ∧
+            ∀ (v : Nat), v ∈ List.range 10 → 1 ≤ v → 7 ≤ Jsp000690.degree Jsp000690.H v :=
+⟨Jsp000690.h_uniform3,
+  ⟨Jsp000690.h_on_nine,
+    ⟨Jsp000690.h_not_two_colourable,
+      ⟨Jsp000690.h_three_colourable,
+        ⟨Jsp000690.h_edge_critical, ⟨Jsp000690.h_vertex_critical, Jsp000690.h_min_degree⟩⟩⟩⟩⟩⟩
+def Jsp000690.H : List Jsp000690.Edge :=
+[(1, 2, 3), (1, 2, 9), (1, 3, 8), (1, 4, 6), (1, 4, 8), (1, 4, 9), (1, 5, 7), (1, 5, 8), (1, 5, 9), (1, 6, 7),
+  (2, 3, 6), (2, 3, 7), (2, 4, 9), (2, 5, 9), (2, 6, 7), (3, 4, 8), (3, 5, 8), (3, 6, 7), (4, 6, 8), (4, 6, 9),
+  (5, 7, 8), (5, 7, 9)]
+def Jsp000690.twoColourable : List Jsp000690.Edge → Bool :=
+fun E => (List.range 512).any fun m => Jsp000690.proper2 E m
+def Jsp000690.degree : List Jsp000690.Edge → Nat → Nat :=
+fun E v => (List.filter (fun e => Jsp000690.memEdge v e) E).length
+def AuditBridge.IntendedStatement : Prop :=
+∃ E,
+  Jsp000690.isUniform3 E = true ∧
+    Jsp000690.onNineVertices E = true ∧
+      AuditBridge.twoColourableBit E = false ∧
+        AuditBridge.properList 3 AuditBridge.colouring3 E = true ∧
+          (∀ (e : Jsp000690.Edge), e ∈ E → AuditBridge.twoColourableBit (Jsp000690.deleteEdge E e) = true) ∧
+            (∀ (v : Nat),
+                v ∈ List.range 10 → 1 ≤ v → AuditBridge.twoColourableBit (Jsp000690.deleteVertex E v) = true) ∧
+              ∀ (v : Nat), v ∈ List.range 10 → 1 ≤ v → 7 ≤ Jsp000690.degree E v
+'Jsp000690.h_uniform3' does not depend on any axioms
+'Jsp000690.h_on_nine' does not depend on any axioms
+'Jsp000690.h_degree_one' does not depend on any axioms
+'Jsp000690.h_min_degree' does not depend on any axioms
+'Jsp000690.h_not_two_colourable' does not depend on any axioms
+'Jsp000690.h_three_colourable' does not depend on any axioms
+'Jsp000690.h_edge_critical' does not depend on any axioms
+'Jsp000690.h_vertex_critical' does not depend on any axioms
+'Jsp000690.h_chromatic_three' does not depend on any axioms
+'Jsp000690.jsp_000690' does not depend on any axioms
+'AuditBridge.intended' depends on axioms: [propext, Quot.sound]

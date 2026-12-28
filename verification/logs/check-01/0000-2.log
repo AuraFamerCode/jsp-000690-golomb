@@ -1,0 +1,174 @@
+Jsp000690.jsp_000690 : And (@Eq.{1} Bool (Jsp000690.isUniform3 Jsp000690.H) Bool.true)
+  (And (@Eq.{1} Bool (Jsp000690.onNineVertices Jsp000690.H) Bool.true)
+    (And (@Eq.{1} Bool (Jsp000690.twoColourable Jsp000690.H) Bool.false)
+      (And
+        (@Eq.{1} Bool
+          (Jsp000690.proper3 Jsp000690.H (@OfNat.ofNat.{0} Nat (nat_lit 10458) (instOfNatNat (nat_lit 10458))))
+          Bool.true)
+        (And
+          (∀ (e : Jsp000690.Edge),
+            @Membership.mem.{0, 0} Jsp000690.Edge (List.{0} Jsp000690.Edge) (@List.instMembership.{0} Jsp000690.Edge)
+                Jsp000690.H e →
+              @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteEdge Jsp000690.H e)) Bool.true)
+          (And
+            (∀ (v : Nat),
+              @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat)
+                  (List.range (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) v →
+                @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) v →
+                  @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteVertex Jsp000690.H v)) Bool.true)
+            (∀ (v : Nat),
+              @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat)
+                  (List.range (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) v →
+                @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) v →
+                  @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 7) (instOfNatNat (nat_lit 7)))
+                    (Jsp000690.degree Jsp000690.H v)))))))
+theorem Jsp000690.jsp_000690 : And (@Eq.{1} Bool (Jsp000690.isUniform3 Jsp000690.H) Bool.true)
+  (And (@Eq.{1} Bool (Jsp000690.onNineVertices Jsp000690.H) Bool.true)
+    (And (@Eq.{1} Bool (Jsp000690.twoColourable Jsp000690.H) Bool.false)
+      (And
+        (@Eq.{1} Bool
+          (Jsp000690.proper3 Jsp000690.H (@OfNat.ofNat.{0} Nat (nat_lit 10458) (instOfNatNat (nat_lit 10458))))
+          Bool.true)
+        (And
+          (∀ (e : Jsp000690.Edge),
+            @Membership.mem.{0, 0} Jsp000690.Edge (List.{0} Jsp000690.Edge) (@List.instMembership.{0} Jsp000690.Edge)
+                Jsp000690.H e →
+              @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteEdge Jsp000690.H e)) Bool.true)
+          (And
+            (∀ (v : Nat),
+              @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat)
+                  (List.range (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) v →
+                @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) v →
+                  @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteVertex Jsp000690.H v)) Bool.true)
+            (∀ (v : Nat),
+              @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat)
+                  (List.range (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) v →
+                @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) v →
+                  @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 7) (instOfNatNat (nat_lit 7)))
+                    (Jsp000690.degree Jsp000690.H v))))))) :=
+@And.intro (@Eq.{1} Bool (Jsp000690.isUniform3 Jsp000690.H) Bool.true)
+  (And (@Eq.{1} Bool (Jsp000690.onNineVertices Jsp000690.H) Bool.true)
+    (And (@Eq.{1} Bool (Jsp000690.twoColourable Jsp000690.H) Bool.false)
+      (And
+        (@Eq.{1} Bool
+          (Jsp000690.proper3 Jsp000690.H (@OfNat.ofNat.{0} Nat (nat_lit 10458) (instOfNatNat (nat_lit 10458))))
+          Bool.true)
+        (And
+          (∀ (e : Jsp000690.Edge),
+            @Membership.mem.{0, 0} Jsp000690.Edge (List.{0} Jsp000690.Edge) (@List.instMembership.{0} Jsp000690.Edge)
+                Jsp000690.H e →
+              @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteEdge Jsp000690.H e)) Bool.true)
+          (And
+            (∀ (v : Nat),
+              @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat)
+                  (List.range (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) v →
+                @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) v →
+                  @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteVertex Jsp000690.H v)) Bool.true)
+            (∀ (v : Nat),
+              @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat)
+                  (List.range (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) v →
+                @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) v →
+                  @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 7) (instOfNatNat (nat_lit 7)))
+                    (Jsp000690.degree Jsp000690.H v)))))))
+  Jsp000690.h_uniform3
+  (@And.intro (@Eq.{1} Bool (Jsp000690.onNineVertices Jsp000690.H) Bool.true)
+    (And (@Eq.{1} Bool (Jsp000690.twoColourable Jsp000690.H) Bool.false)
+      (And
+        (@Eq.{1} Bool
+          (Jsp000690.proper3 Jsp000690.H (@OfNat.ofNat.{0} Nat (nat_lit 10458) (instOfNatNat (nat_lit 10458))))
+          Bool.true)
+        (And
+          (∀ (e : Jsp000690.Edge),
+            @Membership.mem.{0, 0} Jsp000690.Edge (List.{0} Jsp000690.Edge) (@List.instMembership.{0} Jsp000690.Edge)
+                Jsp000690.H e →
+              @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteEdge Jsp000690.H e)) Bool.true)
+          (And
+            (∀ (v : Nat),
+              @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat)
+                  (List.range (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) v →
+                @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) v →
+                  @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteVertex Jsp000690.H v)) Bool.true)
+            (∀ (v : Nat),
+              @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat)
+                  (List.range (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) v →
+                @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) v →
+                  @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 7) (instOfNatNat (nat_lit 7)))
+                    (Jsp000690.degree Jsp000690.H v))))))
+    Jsp000690.h_on_nine
+    (@And.intro (@Eq.{1} Bool (Jsp000690.twoColourable Jsp000690.H) Bool.false)
+      (And
+        (@Eq.{1} Bool
+          (Jsp000690.proper3 Jsp000690.H (@OfNat.ofNat.{0} Nat (nat_lit 10458) (instOfNatNat (nat_lit 10458))))
+          Bool.true)
+        (And
+          (∀ (e : Jsp000690.Edge),
+            @Membership.mem.{0, 0} Jsp000690.Edge (List.{0} Jsp000690.Edge) (@List.instMembership.{0} Jsp000690.Edge)
+                Jsp000690.H e →
+              @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteEdge Jsp000690.H e)) Bool.true)
+          (And
+            (∀ (v : Nat),
+              @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat)
+                  (List.range (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) v →
+                @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) v →
+                  @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteVertex Jsp000690.H v)) Bool.true)
+            (∀ (v : Nat),
+              @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat)
+                  (List.range (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) v →
+                @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) v →
+                  @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 7) (instOfNatNat (nat_lit 7)))
+                    (Jsp000690.degree Jsp000690.H v)))))
+      Jsp000690.h_not_two_colourable
+      (@And.intro
+        (@Eq.{1} Bool
+          (Jsp000690.proper3 Jsp000690.H (@OfNat.ofNat.{0} Nat (nat_lit 10458) (instOfNatNat (nat_lit 10458))))
+          Bool.true)
+        (And
+          (∀ (e : Jsp000690.Edge),
+            @Membership.mem.{0, 0} Jsp000690.Edge (List.{0} Jsp000690.Edge) (@List.instMembership.{0} Jsp000690.Edge)
+                Jsp000690.H e →
+              @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteEdge Jsp000690.H e)) Bool.true)
+          (And
+            (∀ (v : Nat),
+              @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat)
+                  (List.range (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) v →
+                @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) v →
+                  @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteVertex Jsp000690.H v)) Bool.true)
+            (∀ (v : Nat),
+              @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat)
+                  (List.range (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) v →
+                @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) v →
+                  @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 7) (instOfNatNat (nat_lit 7)))
+                    (Jsp000690.degree Jsp000690.H v))))
+        Jsp000690.h_three_colourable
+        (@And.intro
+          (∀ (e : Jsp000690.Edge),
+            @Membership.mem.{0, 0} Jsp000690.Edge (List.{0} Jsp000690.Edge) (@List.instMembership.{0} Jsp000690.Edge)
+                Jsp000690.H e →
+              @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteEdge Jsp000690.H e)) Bool.true)
+          (And
+            (∀ (v : Nat),
+              @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat)
+                  (List.range (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) v →
+                @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) v →
+                  @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteVertex Jsp000690.H v)) Bool.true)
+            (∀ (v : Nat),
+              @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat)
+                  (List.range (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) v →
+                @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) v →
+                  @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 7) (instOfNatNat (nat_lit 7)))
+                    (Jsp000690.degree Jsp000690.H v)))
+          Jsp000690.h_edge_critical
+          (@And.intro
+            (∀ (v : Nat),
+              @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat)
+                  (List.range (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) v →
+                @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) v →
+                  @Eq.{1} Bool (Jsp000690.twoColourable (Jsp000690.deleteVertex Jsp000690.H v)) Bool.true)
+            (∀ (v : Nat),
+              @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat)
+                  (List.range (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))) v →
+                @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) v →
+                  @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 7) (instOfNatNat (nat_lit 7)))
+                    (Jsp000690.degree Jsp000690.H v))
+            Jsp000690.h_vertex_critical Jsp000690.h_min_degree)))))
+'Jsp000690.jsp_000690' does not depend on any axioms

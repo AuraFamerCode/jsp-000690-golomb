@@ -1,0 +1,11 @@
+Jsp000690.h_chromatic_three : And (@Eq.{1} Bool (Jsp000690.twoColourable Jsp000690.H) Bool.false)
+  (@Eq.{1} Bool (Jsp000690.proper3 Jsp000690.H (@OfNat.ofNat.{0} Nat (nat_lit 10458) (instOfNatNat (nat_lit 10458))))
+    Bool.true)
+theorem Jsp000690.h_chromatic_three : And (@Eq.{1} Bool (Jsp000690.twoColourable Jsp000690.H) Bool.false)
+  (@Eq.{1} Bool (Jsp000690.proper3 Jsp000690.H (@OfNat.ofNat.{0} Nat (nat_lit 10458) (instOfNatNat (nat_lit 10458))))
+    Bool.true) :=
+@And.intro (@Eq.{1} Bool (Jsp000690.twoColourable Jsp000690.H) Bool.false)
+  (@Eq.{1} Bool (Jsp000690.proper3 Jsp000690.H (@OfNat.ofNat.{0} Nat (nat_lit 10458) (instOfNatNat (nat_lit 10458))))
+    Bool.true)
+  Jsp000690.h_not_two_colourable Jsp000690.h_three_colourable
+'Jsp000690.h_chromatic_three' does not depend on any axioms
